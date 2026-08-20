@@ -1,5 +1,5 @@
 ---
-name: thought-experiment-deep-reasoning
+name: mind-exp
 description: Thought experiments for deep causal reasoning
 version: 1.0.0
 metadata:

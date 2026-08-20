@@ -24,7 +24,7 @@ From this repository, install the skill directory into the active workspace:
 openclaw skills install ./skills/thought-experiment-deep-reasoning
 ```
 
-Or copy `skills/thought-experiment-deep-reasoning/` to `<workspace>/skills/`. Invoke it explicitly with `$thought-experiment-deep-reasoning` when desired.
+Or copy `skills/thought-experiment-deep-reasoning/` to `<workspace>/skills/`. Invoke it explicitly with `$mind-exp` (or `/mind-exp` where slash commands are supported).
 
 ### Hermes Agent
 
@@ -40,7 +40,7 @@ or a personal skill path:
 ~/.hermes/skills/reasoning/thought-experiment-deep-reasoning/SKILL.md
 ```
 
-If the project is untrusted, run `hermes skills trust` from that project before using project-local skills. To publish this repository as a Hermes tap, retain the `skills/<skill-name>/SKILL.md` layout.
+If the project is untrusted, run `hermes skills trust` from that project before using project-local skills. The frontmatter `name: mind-exp` makes `/mind-exp` the preferred Hermes command. To publish this repository as a Hermes tap, retain the `skills/<skill-name>/SKILL.md` layout.
 
 ## Example prompts
 
