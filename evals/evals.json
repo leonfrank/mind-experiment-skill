@@ -1,0 +1,23 @@
+{
+  "skill_name": "thought-experiment-deep-reasoning",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our internal AI support agent is inaccurate. Is the most valuable next investment a stronger model, access to better tools, or long-term memory? Use a thought experiment that separates these explanations and recommend the next evidence to collect.",
+      "expected_output": "A minimal agent-environment model, controlled alternative worlds, adaptive consequences, and a discriminating evaluation plan.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "A company has grown revenue 30% but its share price has not risen. Analyze the competing explanations without treating revenue growth as sufficient evidence, including base rates, expectations, marginal capital, and a downside tail case.",
+      "expected_output": "Competing causal hypotheses, explicit assumptions, uncertainty rather than false precision, and observable predictions that distinguish the hypotheses.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Should a 200-person company centralize every purchase approval to cut costs? Analyze immediate savings, employee adaptation, failure modes, and the long-run equilibrium. Challenge your preferred answer.",
+      "expected_output": "A one-variable organizational thought experiment that includes second-order effects, a counterexample, tail-risk/survivability considerations, and a staged real-world test.",
+      "files": []
+    }
+  ]
+}
